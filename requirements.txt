@@ -1,0 +1,6 @@
+numpy
+Pillow
+opencv-python
+scipy
+scikit-image
+scikit-learn

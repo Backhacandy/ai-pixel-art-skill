@@ -1,0 +1,4 @@
+{
+ "_note": "인물 key → 얼굴 문구 묶음(heroine·young·male·mature·plain). gen_codex.py 가 style.txt 의 {FACE} 자리에 face/{묶음}.txt 를 끼운다. 설정 portraits_dir 에 있는 인물은 모두 여기 있어야 생성한다.",
+ "example_hero": "male"
+}

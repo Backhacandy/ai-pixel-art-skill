@@ -1,0 +1,22 @@
+{
+ "_note": "blink_cells.py 표정별 감은 눈 칸 스펙 예시. 상자 좌표는 160² 결과 px. keep = 눈 상자 안에 들어온 표정 눈썹, grow = 불투명 상자 넓힘[왼,위,오른,아래], tilt = 코 쪽 끝 낮춤.",
+ "key": "example_hero",
+ "batch": "blink_r1",
+ "skip": {
+  "soft": "이미 감은 눈(눈웃음)"
+ },
+ "defaults": {
+  "keep_same": true
+ },
+ "exprs": {
+  "surprised": {
+   "grow": [
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "sad": {}
+ }
+}

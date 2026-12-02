@@ -1,0 +1,10 @@
+{
+ "_note": "cg_gen.py example_meeting → prompts/cg/cg_common.txt 의 {SCENE}·{LIGHT}·{BG} 자리. refs 는 설정 art_src 기준(인물 확정 원화).",
+ "refs": [
+  "example_hero/example_hero__ref__v01.png"
+ ],
+ "ref_note": "Reference image 1 is the young man (dark navy hair, amber eyes, dark teal work jacket).",
+ "scene": "Scene: the young man stands on a lighthouse stair landing, turning back toward the viewer with a small surprised look, one hand on the brass railing.\nFraming: medium shot from the waist up; his face is at about 40% of the image width and 30% of the image height.",
+ "light": "warm amber light from a lantern at the upper left; everything else is in cool blue evening shadow",
+ "bg": "the round whitewashed stone wall of the lighthouse with a small window showing the evening sea; a spiral iron staircase in large simple shapes, no signs with writing"
+}

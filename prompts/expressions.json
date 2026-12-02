@@ -1,0 +1,28 @@
+{
+ "_note": "표정 이름 → 편집 문구(edit.txt 의 {EXPR}). 인물 전용 문구는 '표정+key' 키로 덮어쓴다. blink_*·talk_* 는 base 시트의 깜빡임·입 칸 원본.",
+ "soft": "a soft happy look: eyes curved into gentle arcs (upper lids lowered and rounded), warm closed-mouth smile with both corners up",
+ "smirk": "a smirk that is clearly asymmetric: one mouth corner pulled high into a cheek dimple, the other corner flat, one eyebrow raised higher than the other",
+ "angry": "angry: mouth open showing clenched teeth, eyebrows in a sharp V, a crease between the brows",
+ "sad": "sad: eyebrows tilted up in the middle, eyes glossy looking down to the side, mouth corners down",
+ "surprised": "eyes wide open, eyebrows raised high, mouth a small open O",
+ "embarrassed": "a strong blush on both cheeks only (two soft oval patches, the nose bridge stays skin-colored), eyes looking away, wavy flustered mouth",
+ "silent": "silent: eyes looking straight down, lids half closed, mouth a flat closed line, eyebrows relaxed",
+ "focus": "focused: eyebrows straight and level, eyes narrowed to half height, mouth unchanged from neutral",
+ "sleepy": "sleepy: one eye nearly shut, drooping lids, small open yawning mouth",
+ "pain": "pain: eyes squeezed nearly shut, eyebrows drawn together and up, the mouth pulled into a grimace with clenched teeth showing only one thin line between the upper and lower teeth",
+ "blink_half": "the upper eyelids lowered halfway over the eyes, everything else identical",
+ "blink_closed": "eyes fully closed as two curved lash lines, everything else identical",
+ "blink_narrow": "eyes nearly open, upper eyelids lowered only slightly, everything else identical",
+ "talk_closed": "lips gently closed in a relaxed neutral line, everything else identical",
+ "talk_half": "mouth slightly open as if speaking a short syllable, everything else identical",
+ "talk_open": "mouth open in a medium vowel shape, everything else identical",
+ "surprised+example_hero": "eyes wide open with the whole iris visible, eyebrows raised high, mouth a clear open O (a large open shape that still reads at 48 px)",
+ "_signal_note": "G5: 인물마다 표정 하나에 '면이 바뀌는' 신호 하나(48px 썸네일에서도 남는 2px 이상 면 변화). 같은 인물 안에서 겹치지 않게 적는다.",
+ "signal": {
+  "example_hero": {
+   "soft": "arc_eyes_smile",
+   "surprised": "mouth_O_eyes_wide",
+   "sad": "mouth_down_eyes_low"
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "_note": "cg_pixel.py CG 스펙 예시(최소). src 는 설정 art_src 기준. figures 좌표 = 원화 크롭 px, lights = 640×360. palette·portrait_info(설정 파일 폴더 기준)는 그 인물 포트레이트 판 결과(palette_{key}.json, por_{key}.info.json).",
+ "key": "cg_example_meeting",
+ "src": "cg/cg_example_meeting__v01.png",
+ "crop": [
+  0,
+  40,
+  1536,
+  864
+ ],
+ "ss": 6,
+ "scene_colors": 24,
+ "figures": [
+  {
+   "id": "example_hero",
+   "role": "human",
+   "palette": "_preview/face_r1/example_hero/palette_example_hero.json",
+   "portrait_info": "_preview/face_r1/example_hero/por_example_hero.info.json",
+   "rect": [
+    520,
+    120,
+    420,
+    700
+   ],
+   "iters": 8,
+   "fg": [
+    [
+     [
+      650,
+      250
+     ],
+     [
+      800,
+      250
+     ],
+     [
+      800,
+      500
+     ],
+     [
+      650,
+      500
+     ]
+    ]
+   ],
+   "bg": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      480,
+      0
+     ],
+     [
+      480,
+      864
+     ],
+     [
+      0,
+      864
+     ]
+    ],
+    [
+     [
+      1000,
+      0
+     ],
+     [
+      1536,
+      0
+     ],
+     [
+      1536,
+      864
+     ],
+     [
+      1000,
+      864
+     ]
+    ]
+   ]
+  }
+ ],
+ "faces": [],
+ "lights": [
+  {
+   "box": [
+    60,
+    40,
+    60,
+    20
+   ],
+   "L_min": 80
+  }
+ ],
+ "engrave": [],
+ "bg_planes": []
+}

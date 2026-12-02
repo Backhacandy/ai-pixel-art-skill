@@ -1,0 +1,13 @@
+{
+ "place": "example_street",
+ "layers": {
+  "far": {
+   "refs": [],
+   "layer": "Layer: distant rooftops. A row of low tin roofs and two chimneys in very low contrast flat blue-grey, standing on the bottom edge of the image. Everything behind and above them is one perfectly flat pure magenta (#FF00FF) chroma-key background with no shading. Nothing touches the left or right edge."
+  },
+  "mid": {
+   "refs": [],
+   "layer": "Layer: the street wall. Whitewashed two-storey houses with teal shutters side by side across the whole width, their bottoms on a flat cobblestone floor band. The left edge and the right edge must match exactly so the image can repeat side by side."
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "_note": "pixelize.py 포트레이트 스펙 예시(가상 인물). landmarks·cloth_probe_src 는 원화 px, target 은 160² 결과 px. 실제 값은 원화를 보고 정한다. src_dir 은 설정 art_src 기준.",
+ "key": "example_hero",
+ "version": "r5",
+ "label": "r1",
+ "kind": "portrait",
+ "ss": 8,
+ "colors": 28,
+ "palette_merge_de": 4.0,
+ "target": {
+  "eye_mid": [
+   94,
+   72
+  ],
+  "face_w": 50,
+  "face_w_min": 48,
+  "face_cx": 88,
+  "eye_dy_max": 5
+ },
+ "age": "adult",
+ "spirit": false,
+ "eye_box_k": [
+  0.22,
+  0.15
+ ],
+ "src_dir": "example_hero",
+ "base": "example_hero__ref__v01.png",
+ "expressions": {
+  "soft": "example_hero__expr__soft__v01.png",
+  "surprised": "example_hero__expr__surprised__v01.png",
+  "sad": "example_hero__expr__sad__v01.png"
+ },
+ "talk": [
+  null,
+  "example_hero__expr__talk_half__v01.png",
+  "example_hero__expr__talk_open__v01.png"
+ ],
+ "blink": [
+  "example_hero__expr__blink_half__v01.png",
+  "example_hero__expr__blink_closed__v01.png",
+  "example_hero__expr__blink_half__v01.png"
+ ],
+ "landmarks": {
+  "eye_l": [
+   600,
+   565
+  ],
+  "eye_r": [
+   818,
+   563
+  ],
+  "mouth": [
+   715,
+   755
+  ],
+  "chin": [
+   710,
+   870
+  ],
+  "face_l": [
+   470,
+   600
+  ],
+  "face_r": [
+   865,
+   600
+  ]
+ },
+ "cloth_probe_src": [
+  [
+   250,
+   980
+  ],
+  [
+   1000,
+   980
+  ]
+ ],
+ "hair_hex": "#1F2A44",
+ "hair_colors": [
+  "#1F2A44"
+ ]
+}

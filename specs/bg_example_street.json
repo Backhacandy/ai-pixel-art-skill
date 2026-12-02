@@ -1,0 +1,31 @@
+{
+ "_note": "bg_pixel.py 배경 스펙 예시. src 는 설정 art_src/bg 기준(bg_gen.py 결과 파일).",
+ "place": "example_street",
+ "size": [
+  1280,
+  360
+ ],
+ "groundLinePx": 64,
+ "colors": 40,
+ "haze": "#2C3A48",
+ "layers": {
+  "far": {
+   "src": "bg_example_street__far__v01.png",
+   "mode": "tile",
+   "suffix": "2_far",
+   "chroma": true,
+   "anchor": "bottom",
+   "gain": 0.85,
+   "haze": 0.4,
+   "blend": 8
+  },
+  "mid": {
+   "src": "bg_example_street__mid__v01.png",
+   "mode": "tile",
+   "suffix": "1_mid",
+   "gain": 1.0,
+   "haze": 0.0,
+   "blend": 16
+  }
+ }
+}
